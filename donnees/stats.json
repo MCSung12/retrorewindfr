@@ -4,12 +4,12 @@
    "lastSeen": "2026-11-04T15:38:47.780369Z",
    "month": 0,
    "name": "Nami⑫",
-   "rank": 1965,
+   "rank": 1966,
    "sus": false,
    "vr": 46789,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -95,19 +95,19 @@
       29
      ]
     ],
-    "vrank": 1826
+    "vrank": 1827
    }
   },
   "042949819707": {
    "lastSeen": "2026-11-28T01:16:40.991976Z",
    "month": 244,
    "name": "",
-   "rank": 5470,
+   "rank": 5474,
    "sus": false,
    "vr": 24897,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -163,7 +163,7 @@
       58
      ]
     ],
-    "vrank": 4922
+    "vrank": 4926
    }
   },
   "043553277950": {
@@ -175,7 +175,7 @@
    "vr": 43710,
    "week": 3645,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Rosalina",
@@ -345,12 +345,12 @@
    "lastSeen": "2026-11-28T10:13:58.583902Z",
    "month": -181,
    "name": "zozu",
-   "rank": 152007,
+   "rank": 152096,
    "sus": true,
    "vr": 94850,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -465,23 +465,23 @@
       12
      ]
     ],
-    "vrank": 88072
+    "vrank": 88137
    }
   },
   "077309541834": {
-   "lastSeen": "2026-12-23T16:06:22.282174Z",
-   "month": 4875,
+   "lastSeen": "2026-12-23T21:08:30.259855Z",
+   "month": 6127,
    "name": "ЯQM☆Shizu",
-   "rank": 1285,
+   "rank": 1269,
    "sus": false,
-   "vr": 60096,
-   "week": 3359,
+   "vr": 60613,
+   "week": 4366,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
-      1613
+      1629
      ],
      [
       "Rosalina",
@@ -489,15 +489,15 @@
      ],
      [
       "Large Mii Outfit C (Male)",
-      307
+      308
      ]
     ],
     "combo": [
      "Funky Kong + Flame Runner",
-     1602,
+     1618,
      3.9
     ],
-    "d24": 284,
+    "d24": 804,
     "hist": [
      [
       "2026-11-09",
@@ -630,43 +630,43 @@
     ],
     "histAt": "2026-12-23T17:57:02Z",
     "pid": "130506",
-    "races": 2680,
+    "races": 2702,
     "recent": [
      [
-      "2026-12-23T16:03",
-      "Wii Daisy Circuit",
-      9,
-      12
+      "2026-12-23T21:08",
+      "SNES Mario Circuit 1 / SW2 Mario Circuit 1",
+      4,
+      7
      ],
      [
-      "2026-12-23T15:59",
-      "SW2 Bowser's Castle",
-      11,
-      12
+      "2026-12-23T21:06",
+      "SNES Ghost Valley 1 / SW2 Ghost Valley 1",
+      5,
+      8
      ],
      [
-      "2026-12-23T15:55",
-      "3DS Wario's Shipyard / SW2 Wario's Shipyard",
-      11,
-      11
+      "2026-12-23T21:02",
+      "GBA Bowser Castle 2",
+      5,
+      5
      ],
      [
-      "2026-12-23T15:51",
-      "3DS Piranha Plant Slide",
-      10,
-      12
+      "2026-12-23T20:59",
+      "GBA Bowser Castle 4 / Tour Bowser Castle 4",
+      4,
+      4
      ],
      [
-      "2026-12-23T15:48",
-      "DS Tick-Tock Clock / Wii U Tick-Tock Clock",
-      6,
-      12
+      "2026-12-23T20:56",
+      "Wii Dry Dry Ruins",
+      4,
+      4
      ]
     ],
     "tracks": [
      [
       "GBA Rainbow Road / GBA Rainbow Road DX",
-      74
+      75
      ],
      [
       "3DS DK Jungle",
@@ -681,7 +681,7 @@
     "vehs": [
      [
       "Flame Runner",
-      2250
+      2266
      ],
      [
       "Mach Bike",
@@ -692,19 +692,19 @@
       73
      ]
     ],
-    "vrank": 1202
+    "vrank": 1187
    }
   },
   "077309565431": {
    "lastSeen": "2026-08-23T15:11:16.45612Z",
    "month": 0,
    "name": "Seika",
-   "rank": 9321,
+   "rank": 9323,
    "sus": false,
    "vr": 17582,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -778,19 +778,19 @@
       6
      ]
     ],
-    "vrank": 8065
+    "vrank": 8066
    }
   },
   "081604556112": {
    "lastSeen": "2026-09-17T02:54:06.793195Z",
    "month": 0,
    "name": "Thalens",
-   "rank": 17206,
+   "rank": 17209,
    "sus": false,
    "vr": 11870,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Luigi",
@@ -876,7 +876,7 @@
       5
      ]
     ],
-    "vrank": 14342
+    "vrank": 14345
    }
   },
   "142335714085": {
@@ -888,7 +888,7 @@
    "vr": 102044,
    "week": 601,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -1003,7 +1003,7 @@
       102044
      ]
     ],
-    "histAt": "2026-12-22T22:08:48Z",
+    "histAt": "2026-12-23T23:12:55Z",
     "pid": "601793317",
     "races": 3447,
     "recent": [
@@ -1071,19 +1071,19 @@
    }
   },
   "154618976757": {
-   "lastSeen": "2026-12-23T00:20:12.806509Z",
-   "month": -5494,
+   "lastSeen": "2026-12-23T21:08:30.259855Z",
+   "month": -5515,
    "name": "ЯQΜ☆Dark",
-   "rank": 151923,
+   "rank": 152012,
    "sus": true,
-   "vr": 158604,
-   "week": -3043,
+   "vr": 158583,
+   "week": -2878,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
-      1496
+      1522
      ],
      [
       "Dry Bowser",
@@ -1096,10 +1096,10 @@
     ],
     "combo": [
      "Funky Kong + Flame Runner",
-     1493,
-     19.4
+     1519,
+     19.5
     ],
-    "d24": -56,
+    "d24": -55,
     "hist": [
      [
       "2026-11-08",
@@ -1156,37 +1156,37 @@
     ],
     "histAt": "2026-12-23T17:57:02Z",
     "pid": "154101",
-    "races": 2950,
+    "races": 2976,
     "recent": [
      [
-      "2026-12-23T00:20",
-      "GBA Rainbow Road / GBA Rainbow Road DX",
-      1,
-      3
+      "2026-12-23T21:08",
+      "SNES Mario Circuit 1 / SW2 Mario Circuit 1",
+      6,
+      7
      ],
      [
-      "2026-12-23T00:18",
-      "Wii Bowser's Castle",
-      2,
-      3
+      "2026-12-23T21:06",
+      "SNES Ghost Valley 1 / SW2 Ghost Valley 1",
+      3,
+      8
      ],
      [
-      "2026-12-22T23:55",
-      "RMX Vanilla Lake 1",
-      2,
+      "2026-12-23T21:02",
+      "GBA Bowser Castle 2",
+      3,
       5
      ],
      [
-      "2026-12-22T23:52",
-      "3DS Music Park",
-      1,
+      "2026-12-23T20:59",
+      "GBA Bowser Castle 4 / Tour Bowser Castle 4",
+      3,
       4
      ],
      [
-      "2026-12-22T23:45",
-      "Tour Madrid Drive",
+      "2026-12-23T20:56",
+      "Wii Dry Dry Ruins",
       3,
-      6
+      4
      ]
     ],
     "tracks": [
@@ -1196,7 +1196,7 @@
      ],
      [
       "GBA Rainbow Road / GBA Rainbow Road DX",
-      96
+      97
      ],
      [
       "Wii U Electrodrome",
@@ -1207,7 +1207,7 @@
     "vehs": [
      [
       "Flame Runner",
-      2855
+      2881
      ],
      [
       "Bullet Bike",
@@ -1218,7 +1218,7 @@
       32
      ]
     ],
-    "vrank": 88005
+    "vrank": 88070
    }
   },
   "167503850223": {
@@ -1230,7 +1230,7 @@
    "vr": 193284,
    "week": 8593,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -1424,12 +1424,12 @@
    "lastSeen": "2026-09-28T18:33:26.303117Z",
    "month": 0,
    "name": "New Mii",
-   "rank": 14950,
+   "rank": 14953,
    "sus": false,
    "vr": 13012,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -1499,19 +1499,19 @@
       161
      ]
     ],
-    "vrank": 12597
+    "vrank": 12600
    }
   },
   "382252268304": {
    "lastSeen": "2026-12-10T15:21:26.57544Z",
    "month": -270,
    "name": "Noctis",
-   "rank": 8747,
+   "rank": 8746,
    "sus": false,
    "vr": 18400,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -1614,7 +1614,7 @@
    "vr": 181818,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -1760,12 +1760,12 @@
    "lastSeen": "2026-09-11T23:40:28.860429Z",
    "month": 0,
    "name": "Léogenius",
-   "rank": 56332,
+   "rank": 56347,
    "sus": false,
    "vr": 5659,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Yoshi",
@@ -1851,7 +1851,7 @@
       3
      ]
     ],
-    "vrank": 42933
+    "vrank": 42947
    }
   },
   "451574014959": {
@@ -1863,7 +1863,7 @@
    "vr": 115746,
    "week": 423,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Daisy",
@@ -1890,7 +1890,7 @@
       115746
      ]
     ],
-    "histAt": "2026-12-22T22:08:48Z",
+    "histAt": "2026-12-23T23:12:55Z",
     "pid": "602448879",
     "races": 2201,
     "recent": [
@@ -1961,12 +1961,12 @@
    "lastSeen": "2026-08-21T21:51:34.957095Z",
    "month": 0,
    "name": "Pazu",
-   "rank": 2029,
+   "rank": 2031,
    "sus": false,
    "vr": 45900,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -2052,19 +2052,19 @@
       54
      ]
     ],
-    "vrank": 1888
+    "vrank": 1890
    }
   },
   "515396217801": {
    "lastSeen": "2026-12-17T10:32:29.630676Z",
    "month": 4338,
    "name": "NAKS",
-   "rank": 4183,
+   "rank": 4184,
    "sus": false,
    "vr": 29956,
    "week": 1282,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -2231,19 +2231,19 @@
       5
      ]
     ],
-    "vrank": 3788
+    "vrank": 3789
    }
   },
   "528281051468": {
    "lastSeen": "2026-12-20T22:13:51.074966Z",
    "month": 3391,
    "name": "TiltKart",
-   "rank": 573,
+   "rank": 575,
    "sus": false,
    "vr": 91890,
    "week": 3179,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
@@ -2354,23 +2354,23 @@
       12
      ]
     ],
-    "vrank": 537
+    "vrank": 539
    }
   },
   "528424145290": {
-   "lastSeen": "2026-12-23T16:58:34.155098Z",
-   "month": 9299,
+   "lastSeen": "2026-12-23T23:12:41.037199Z",
+   "month": 8166,
    "name": "☆ιέφ☆",
-   "rank": 492,
+   "rank": 493,
    "sus": false,
-   "vr": 99538,
-   "week": 2189,
+   "vr": 99435,
+   "week": 2086,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
-      7349
+      7355
      ],
      [
       "Toadette",
@@ -2383,10 +2383,10 @@
     ],
     "combo": [
      "Funky Kong + Flame Runner",
-     7348,
+     7354,
      7.5
     ],
-    "d24": 977,
+    "d24": 874,
     "hist": [
      [
       "2026-11-08",
@@ -2551,37 +2551,37 @@
     ],
     "histAt": "2026-12-23T17:57:02Z",
     "pid": "143167882",
-    "races": 7398,
+    "races": 7404,
     "recent": [
      [
-      "2026-12-23T16:58",
-      "Tour Athens Dash",
-      11,
-      12
-     ],
-     [
-      "2026-12-23T16:54",
-      "Wii U Excitebike Arena",
+      "2026-12-23T23:11",
+      "RMX Donut Plains 1",
       6,
-      11
+      6
      ],
      [
-      "2026-12-23T16:50",
-      "Wii Mushroom Gorge",
-      5,
-      12
+      "2026-12-23T23:05",
+      "Tour Vancouver Velocity",
+      2,
+      2
      ],
      [
-      "2026-12-23T16:46",
-      "DS Figure 8 Circuit",
-      7,
-      10
+      "2026-12-23T23:02",
+      "Wii U Bone-Dry Dunes",
+      2,
+      2
      ],
      [
-      "2026-12-23T16:44",
-      "Wii U Cloudtop Cruise",
-      7,
-      11
+      "2026-12-23T22:56",
+      "Beta Waluigi Pinball / DS Waluigi Pinball",
+      3,
+      9
+     ],
+     [
+      "2026-12-23T22:52",
+      "Tour Singapore Speedway",
+      6,
+      8
      ]
     ],
     "tracks": [
@@ -2595,14 +2595,14 @@
      ],
      [
       "Beta Waluigi Pinball / DS Waluigi Pinball",
-      224
+      225
      ]
     ],
     "veh": "bike",
     "vehs": [
      [
       "Flame Runner",
-      7370
+      7376
      ],
      [
       "Bullet Bike",
@@ -2613,23 +2613,23 @@
       6
      ]
     ],
-    "vrank": 462
+    "vrank": 463
    }
   },
   "532576107246": {
-   "lastSeen": "2026-12-23T17:26:54.497471Z",
-   "month": 2518,
+   "lastSeen": "2026-12-23T21:08:30.259855Z",
+   "month": 3358,
    "name": "ЯQΜ☆Fey",
-   "rank": 189,
+   "rank": 185,
    "sus": false,
-   "vr": 123077,
-   "week": 2988,
+   "vr": 123917,
+   "week": 3828,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Funky Kong",
-      1313
+      1345
      ],
      [
       "Daisy",
@@ -2642,10 +2642,10 @@
     ],
     "combo": [
      "Funky Kong + Flame Runner",
-     1312,
-     13.8
+     1344,
+     13.9
     ],
-    "d24": 321,
+    "d24": 1176,
     "hist": [
      [
       "2026-11-10",
@@ -2726,37 +2726,37 @@
     ],
     "histAt": "2026-12-23T17:57:02Z",
     "pid": "162542",
-    "races": 2838,
+    "races": 2870,
     "recent": [
      [
-      "2026-12-23T17:27",
+      "2026-12-23T21:06",
+      "SNES Ghost Valley 1 / SW2 Ghost Valley 1",
+      7,
+      8
+     ],
+     [
+      "2026-12-23T21:02",
+      "GBA Bowser Castle 2",
+      4,
+      5
+     ],
+     [
+      "2026-12-23T20:59",
+      "GBA Bowser Castle 4 / Tour Bowser Castle 4",
+      2,
+      4
+     ],
+     [
+      "2026-12-23T20:56",
+      "Wii Dry Dry Ruins",
+      2,
+      4
+     ],
+     [
+      "2026-12-23T20:53",
       "GBA Ribbon Road / Wii U Ribbon Road",
       3,
-      12
-     ],
-     [
-      "2026-12-23T17:22",
-      "Beta Waluigi Pinball / DS Waluigi Pinball",
-      3,
-      11
-     ],
-     [
-      "2026-12-23T17:18",
-      "Wii Koopa Cape",
-      9,
-      11
-     ],
-     [
-      "2026-12-23T17:14",
-      "DS Luigi's Mansion",
-      6,
-      11
-     ],
-     [
-      "2026-12-23T17:10",
-      "3DS Toad Circuit",
-      12,
-      12
+      3
      ]
     ],
     "tracks": [
@@ -2766,7 +2766,7 @@
      ],
      [
       "GBA Rainbow Road / GBA Rainbow Road DX",
-      84
+      85
      ],
      [
       "SW2 Ghost Valley",
@@ -2777,7 +2777,7 @@
     "vehs": [
      [
       "Flame Runner",
-      1409
+      1441
      ],
      [
       "Mach Bike",
@@ -2788,19 +2788,19 @@
       9
      ]
     ],
-    "vrank": 178
+    "vrank": 175
    }
   },
   "536870919017": {
    "lastSeen": "2026-11-30T22:44:43.579496Z",
    "month": 2191,
    "name": "Marmon",
-   "rank": 116,
+   "rank": 117,
    "sus": false,
    "vr": 139299,
    "week": 0,
    "x": {
-    "at": "2026-12-23T17:57:02Z",
+    "at": "2026-12-23T23:12:55Z",
     "chars": [
      [
       "Yoshi",
@@ -2895,9 +2895,9 @@
       41
      ]
     ],
-    "vrank": 111
+    "vrank": 112
    }
   }
  },
- "statsAt": "2026-12-23T17:57:02Z"
+ "statsAt": "2026-12-23T23:12:55Z"
 }
